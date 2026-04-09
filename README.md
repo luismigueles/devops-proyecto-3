@@ -1,16 +1,45 @@
-echo "# devops-proyecto-3" > README.md
-echo "## Kubernetes - Nginx + MySQL + phpMyAdmin" >> README.md
-echo "" >> README.md
-echo "### Cómo desplegar" >> README.md
-echo '```bash' >> README.md
-echo "kubectl apply -f nginx-deployment.yaml" >> README.md
-echo "kubectl apply -f nginx-service.yaml" >> README.md
-echo "kubectl apply -f mysql-deployment.yaml" >> README.md
-echo "kubectl apply -f mysql-service.yaml" >> README.md
-echo "kubectl apply -f phpmyadmin-deployment.yaml" >> README.md
-echo "kubectl apply -f phpmyadmin-service.yaml" >> README.md
-echo '```' >> README.md
-powershell
+# devops-proyecto-3
+
+## Kubernetes - Nginx + MySQL + phpMyAdmin
+
+Despliegue de una aplicación completa en Kubernetes local con Minikube.
+
+## Tecnologías
+
+- Kubernetes (Minikube)
+- Nginx Alpine
+- MySQL 8
+- phpMyAdmin
+
+## Cómo desplegar
+
+```bash
+kubectl apply -f nginx-deployment.yaml
+kubectl apply -f nginx-service.yaml
+kubectl apply -f mysql-deployment.yaml
+kubectl apply -f mysql-service.yaml
+kubectl apply -f phpmyadmin-deployment.yaml
+kubectl apply -f phpmyadmin-service.yaml
+Acceso
+bash
+minikube service phpmyadmin
+Usuario: root
+Contraseña: root123
+
+Verificar estado
+bash
+kubectl get pods
+kubectl get services
+Autor
+luismigueles
+
+text
+
+---
+
+## ✅ Guarda y sube
+
+```powershell
 git add README.md
-git commit -m "docs: add README"
+git commit -m "docs: fix README formatting"
 git push
